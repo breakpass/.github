@@ -128,4 +128,4 @@ curl -X POST https://breakpass.dev/api/book -H 'Content-Type: application/json' 
 
 We open to our first customers soon. **[Join the waitlist](https://breakpass.dev/waitlist/)** or write to [founders@breakpass.dev](mailto:founders@breakpass.dev).
 
-[Website](https://breakpass.dev/) | [X](https://x.com/afterfault_ai) | [LinkedIn](https://www.linkedin.com/company/afterfault-ai/) | [Report a vulnerability in Breakpass](mailto:security@breakpass.dev)
+[Website](https://breakpass.dev/) | [X](https://x.com/breakpass_dev) | [LinkedIn](https://www.linkedin.com/company/afterfault-ai/) | [Report a vulnerability in Breakpass](mailto:security@breakpass.dev)
