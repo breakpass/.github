@@ -11,7 +11,7 @@
 
 Fixed prices from $2,900. Your report in 5 days. Based in San Francisco, for software companies anywhere.
 
-**[breakpass.dev](https://breakpass.dev/)** | [Read a sample report](https://breakpass.dev/sample-report/) | [See prices](https://breakpass.dev/products/) | **[Join the waitlist](https://breakpass.dev/waitlist/)**
+**[breakpass.dev](https://breakpass.dev/)** | [API docs](https://breakpass.dev/developers/) | [MCP server](https://breakpass.dev/developers/mcp/) | [CLI](https://breakpass.dev/developers/cli/) | [Sample report](https://breakpass.dev/sample-report/) | [Prices](https://breakpass.dev/products/) | **[Join the waitlist](https://breakpass.dev/waitlist/)**
 
 ## One break-in, start to finish
 
@@ -111,6 +111,9 @@ Everything we publish can be read without a browser.
 
 | You need | Ask for |
 | --- | --- |
+| [Breakpass API docs](https://breakpass.dev/developers/) | [`breakpass.dev/developers/`](https://breakpass.dev/developers/) and [`openapi.json`](https://breakpass.dev/openapi.json) |
+| [Breakpass MCP server](https://breakpass.dev/developers/mcp/) | Remote Product (`https://breakpass.dev/mcp`) and Docs (`https://breakpass.dev/docs/mcp`) Streamable HTTP servers |
+| [Breakpass CLI and local MCP](https://breakpass.dev/developers/cli/) | `npx -y @breakpass/mcp` ([`breakpass/breakpass-mcp`](https://github.com/breakpass/breakpass-mcp)) |
 | A short summary of Breakpass | [`breakpass.dev/llms.txt`](https://breakpass.dev/llms.txt) |
 | The answer to one question | `breakpass.dev/.well-known/search?q=pentest+cost` |
 | Any page as Markdown | Its address plus `.md`, such as [`breakpass.dev/index.md`](https://breakpass.dev/index.md) |
